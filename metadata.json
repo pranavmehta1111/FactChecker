@@ -1,7 +1,0 @@
-{
-  "name": "LabelCheck",
-  "description": "A health-conscious app designed to analyze packaged food ingredients, identify harmful additives like Palm Oil or INS numbers, and get a simple health risk score. Made by Pranav Mehta.",
-  "requestFramePermissions": [
-    "camera"
-  ]
-}
